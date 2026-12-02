@@ -1,12 +1,12 @@
 <!-- Unit 5 Project
 Requirements
-[  ] <div> and <span>
-[  ] border:, margin:, and padding: 
-[  ] Three Images
+[ yup ] <div> and <span>
+[ yuyup ] border:, margin:, and padding: 
+[ yuyuyuyp ] Three Images
 
 Select TWO Additional Features to Add  
 [ no ] Feature 1 - Flexbox
-[ no ] Feature 2 - Flip Card
+[ yes ] Feature 2 - Flip Card
 [ no ] Feature 3 - Animation
 [ no ] Feature 4 - Linear Gradient
 [ no ] Feature 5 - Use <details> and <summary>
@@ -18,13 +18,21 @@ Select TWO Additional Features to Add
 
 <head>
   <title>Unit 5 Project</title>
+
   <meta charset="utf-8">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Iceland&display=swap" rel="stylesheet">
+
   <style>
+
 
     body {background-image:url(https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQbiVz969UjPkvrDaPUFqgc11j5FTm7c8i3rJVr53wE2Q&s=10);
     background-size:cover;
     text-align:center;
-    background-repeat:repeat
+    background-repeat:repeat;
+font-family:"Iceland"
   }
 
 .title {font-size:70px;
@@ -36,7 +44,8 @@ border:5px solid #14161C;
 margin-bottom:20px
 }
 
-.yey {margin-bottom:40px}
+.yey {margin-bottom:40px;
+margin:auto}
 
 .intro {Background-color:#0B0C0F;
   width:fit-content;
@@ -58,6 +67,46 @@ width:fit-content;
 padding:20px;
 margin:auto}
 
+.flip-card {
+  background-color: transparent;
+  width: 500px;
+  height: 255px;
+  perspective: 1000px;
+  margin:auto;
+}
+
+.flip-card-inner {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  text-align: center;
+  transition: transform 0.6s;
+  transform-style: preserve-3d;
+  box-shadow: 0 2px 100px 0 rgba(0,0,0,0.2);
+}
+
+.flip-card:hover .flip-card-inner {
+  transform: rotateY(180deg);
+}
+
+.flip-card-front, .flip-card-back {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  -webkit-backface-visibility: hidden;
+  backface-visibility: hidden;
+}
+
+.flip-card-front {
+  background-color: #bbb;
+  color: black;
+}
+
+.flip-card-back {
+  background-color: #A0ABBA;
+  color: #313944;
+  transform: rotateY(180deg);
+}
 .photo {
   width:150px;
   border:solid 2px #7B8CA6;
@@ -85,11 +134,16 @@ margin:auto}
   can explain it bc its very subjective/open ended and very confusing)</span></h3>
 
 </div>
-
-<img class="yey" src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTUZv2wWrG3YNKymdkxFacNiE8S7h1lXHT21VlfIX96jg&s=10" alt="signalis loading screen">
-
-
-<p class="hi">blah blah blah</p>
+<div class="flip-card">
+  <div class="flip-card-inner">
+    <div class="flip-card-front">
+      <img class=yey src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTUZv2wWrG3YNKymdkxFacNiE8S7h1lXHT21VlfIX96jg&s=10" alt="signalis loading screen" width=500px height=255px>
+    </div>
+    <div class="flip-card-back">
+      <p>Signalis is about blah b;ah blah</p> 
+    </div>
+  </div>
+</div>
 
 <h2 class="characters">Characters</h2>
 
